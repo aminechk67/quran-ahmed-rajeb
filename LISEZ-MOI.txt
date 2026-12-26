@@ -1,0 +1,17 @@
+CORAN QALUN, VERSION WEB (iPhone, iPad, ordinateur)
+
+METTRE LE SITE EN LIGNE (depuis un ordinateur, une seule fois)
+Tout le contenu de ce dossier forme le site. Rien à installer ni à compiler.
+L'hébergement doit être en https.
+- GitHub Pages : déposez les fichiers dans un dépôt public, puis Settings > Pages > branche main.
+- Cloudflare Pages ou Netlify : déposez le dossier entier dans la page de création d'un site.
+
+SUR L'IPHONE
+1. Ouvrir l'adresse dans Safari.
+2. Partager > Sur l'écran d'accueil > Ajouter.
+3. Ouvrir l'application depuis la nouvelle icône.
+4. Sans connexion : Paramètres > Mushaf complet, et Gestionnaire audio pour les sourates.
+
+METTRE À JOUR
+Remplacer tous les fichiers en ligne par ceux de la nouvelle version, sw.js compris.
+La nouvelle version apparaît à la deuxième ouverture.

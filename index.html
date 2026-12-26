@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; script-src 'self'; connect-src 'self' https://quran-audio.abdeljawad.com; media-src 'self' blob: https://quran-audio.abdeljawad.com">
+<meta property="og:title" content="Coran Qalun, Cheikh Ahmed Rajab"><meta property="og:description" content="Mushaf en lecture Qalun et récitation du Cheikh Ahmed Rajab, aya par aya."><meta name="robots" content="noindex">
+<meta name="theme-color" content="#faf8f7">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Coran Qalun"><meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="apple-touch-icon" href="icon-180.png"><link rel="icon" href="icon-180.png"><link rel="manifest" href="manifest.webmanifest">
+<title>Coran Qalun</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="probe" style="position:fixed;visibility:hidden;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)"></div>
+<section id="home">
+  <header class="appbar">
+    <div class="bar" id="homeBar"><h1>Coran Qalun</h1>
+      <button class="ib" id="hLast" data-i="book" aria-label="Dernière page"></button>
+      <button class="ib" id="hSearch" data-i="search" aria-label="Rechercher"></button>
+      <button class="ib" id="hMore" data-i="more" aria-label="Plus d’options"></button></div>
+    <div class="bar" id="searchBar" hidden><button class="ib" id="sBack" data-i="back" aria-label="Fermer la recherche"></button>
+      <input id="q" type="search" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Sourate, page ou texte arabe" enterkeyhint="search">
+      <button class="ib" id="sClear" data-i="close" aria-label="Effacer"></button></div>
+    <nav class="tabs" id="tabs"><button class="on">Sourates</button><button>Juz’</button><button>Favoris</button><i id="ink"></i></nav>
+  </header>
+  <div id="pager"><div class="list" id="lSura"></div><div class="list" id="lJuz"></div><div class="list" id="lMark"></div></div>
+  <div class="list" id="results" hidden></div>
+</section>
+
+<section id="reader" hidden>
+  <div id="stage"><div id="track"></div></div>
+  <header class="appbar over" id="rTop"><div class="bar">
+    <button class="ib" id="rBack" data-i="back" aria-label="Retour"></button>
+    <div class="ttl" id="rTitle" role="button"><b></b><small></small></div>
+    <button class="ib" id="rMark" data-i="mark0" aria-label="Ajouter la page aux favoris"></button>
+    <button class="ib" id="rTheme" data-i="contrast" aria-label="Thème de la page"></button>
+    <button class="ib" id="rMore" data-i="more" aria-label="Plus d’options"></button></div></header>
+  <div id="ayahMenu" hidden></div>
+</section>
+
+<section id="screen" hidden><header class="appbar"><div class="bar"><button class="ib" id="xBack" data-i="back" aria-label="Retour"></button><h1 id="xTitle"></h1><button class="ib" id="xAct" hidden></button></div></header><div class="list" id="xBody"></div></section>
+
+<footer id="abar" hidden></footer>
+<div id="shade" hidden></div><div id="layer"></div><div id="toast"></div>
+<script src="data.js"></script><script src="audio-data.js"></script><script src="web.js"></script><script src="app.js"></script>
+</body>
+</html>
